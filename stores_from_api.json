@@ -1,0 +1,45 @@
+﻿{
+    "value":  [
+                  {
+                      "id":  "8da14779-9181-4a63-9ad5-461792d187a0",
+                      "name":  "Simba Supermarket Downtown",
+                      "location":  "123 Main St, Kigali",
+                      "layout":  "{\"walls\":[],\"entry\":{\"x\":50,\"y\":500}}",
+                      "createdAt":  "2026-03-07T15:24:27.367Z",
+                      "updatedAt":  "2026-03-07T15:24:27.367Z"
+                  },
+                  {
+                      "id":  "c300dbea-032f-464e-908d-cc7c1d0b2d01",
+                      "name":  "Simba Supermarket Downtown",
+                      "location":  "123 Main St, Kigali",
+                      "layout":  "{\"walls\":[],\"entry\":{\"x\":50,\"y\":500}}",
+                      "createdAt":  "2026-03-09T20:11:18.657Z",
+                      "updatedAt":  "2026-03-09T20:11:18.657Z"
+                  },
+                  {
+                      "id":  "0d56bed8-8eec-43e3-9a80-35e34397563a",
+                      "name":  "Simba Supermarket Downtown",
+                      "location":  "123 Main St, Kigali",
+                      "layout":  "{\"walls\":[],\"entry\":{\"x\":50,\"y\":500}}",
+                      "createdAt":  "2026-03-09T20:17:25.142Z",
+                      "updatedAt":  "2026-03-09T20:17:25.142Z"
+                  },
+                  {
+                      "id":  "5afcdb5a-1571-45c2-a219-de534bd2c776",
+                      "name":  "Nyobora Virtual Mall",
+                      "location":  "Virtual Environment 1",
+                      "layout":  "{\"walls\":[{\"x1\":0,\"y1\":0,\"x2\":1000,\"y2\":0},{\"x1\":1000,\"y1\":0,\"x2\":1000,\"y2\":1000},{\"x1\":1000,\"y1\":1000,\"x2\":0,\"y2\":1000},{\"x1\":0,\"y1\":1000,\"x2\":0,\"y2\":0}],\"entry\":{\"x\":500,\"y\":950}}",
+                      "createdAt":  "2026-03-10T05:43:09.096Z",
+                      "updatedAt":  "2026-03-10T05:43:09.096Z"
+                  },
+                  {
+                      "id":  "1fc45ff8-84ea-4bd3-af80-5fc587079b48",
+                      "name":  "Nyobora Virtual Mall",
+                      "location":  "Virtual Environment 1",
+                      "layout":  "{\"walls\":[{\"x1\":0,\"y1\":0,\"x2\":1000,\"y2\":0},{\"x1\":1000,\"y1\":0,\"x2\":1000,\"y2\":1000},{\"x1\":1000,\"y1\":1000,\"x2\":0,\"y2\":1000},{\"x1\":0,\"y1\":1000,\"x2\":0,\"y2\":0}],\"entry\":{\"x\":500,\"y\":950}}",
+                      "createdAt":  "2026-03-10T05:53:09.073Z",
+                      "updatedAt":  "2026-03-10T05:53:09.073Z"
+                  }
+              ],
+    "Count":  5
+}
